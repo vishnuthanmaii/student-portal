@@ -8,7 +8,7 @@ Student Learning and Performance Analytics Platform for the DIGIT IT Internship 
 - Roll number: **[2311CS020077]**
 - Public repository: **[https://github.com/vishnuthanmaii/student-portal.git]**
 - Deployed application: **[http://localhost:5173/]**
-- Demonstration video: **[Add your video URL]**
+- Demonstration video: **[https://share.gemini.google/Z7Ns0p0neG7m]**
 
 ## Product overview
 
