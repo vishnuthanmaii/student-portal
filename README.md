@@ -5,8 +5,8 @@ Student Learning and Performance Analytics Platform for the DIGIT IT Internship 
 ## Candidate details
 
 - Full name: **[Bandari Vishunu Thanmai]**
-- Roll number: **[2311CS020041]**
-- Public repository: **[Add your GitHub repository URL]**
+- Roll number: **[2311CS020077]**
+- Public repository: **[https://github.com/vishnuthanmaii/student-portal.git]**
 - Deployed application: **[http://localhost:5173/]**
 - Demonstration video: **[Add your video URL]**
 
